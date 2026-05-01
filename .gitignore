@@ -14,3 +14,6 @@
 .idea/
 *.swp
 *.swo
+
+# Local settings
+.claude/settings.local.json
